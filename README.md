@@ -1,8 +1,9 @@
 # @anakin/sdk
 
-[![npm version](https://img.shields.io/npm/v/@anakin/sdk.svg)](https://www.npmjs.com/package/@anakin/sdk)
-[![Node Version](https://img.shields.io/node/v/@anakin/sdk.svg)](https://www.npmjs.com/package/@anakin/sdk)
-[![License](https://img.shields.io/npm/l/@anakin/sdk.svg)](https://github.com/Anakin-Inc/anakin-node/blob/main/LICENSE)
+[![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)](https://nodejs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](https://www.typescriptlang.org)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+![Status](https://img.shields.io/badge/status-alpha-orange.svg)
 
 Official Node.js / TypeScript SDK for [Anakin](https://anakin.io) — web scraping, crawling, search, and Wire actions.
 
