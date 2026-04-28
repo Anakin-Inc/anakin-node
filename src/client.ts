@@ -2,7 +2,7 @@
  * Anakin SDK — public entry point.
  *
  * Quickstart:
- *   import { Anakin } from '@anakin/sdk'
+ *   import { Anakin } from '@anakin-io/sdk'
  *   const client = new Anakin({ apiKey: 'ak-...' })
  *   const doc = await client.scrape('https://example.com', { formats: ['markdown'] })
  *   console.log(doc.markdown)

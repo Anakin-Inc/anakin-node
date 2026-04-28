@@ -132,7 +132,7 @@ export class HttpClient {
     const url = this.buildUrl(path, params)
     const headers: Record<string, string> = {
       'X-API-Key': this.apiKey,
-      'User-Agent': `@anakin/sdk/${VERSION}`,
+      'User-Agent': `@anakin-io/sdk/${VERSION}`,
       Accept: 'application/json',
     }
     if (body !== undefined) headers['Content-Type'] = 'application/json'

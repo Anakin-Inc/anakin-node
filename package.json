@@ -1,5 +1,5 @@
 {
-  "name": "@anakin/sdk",
+  "name": "@anakin-io/sdk",
   "version": "0.1.0",
   "description": "Official Node.js / TypeScript SDK for Anakin (anakin.io) — web scraping, crawling, search, and Wire actions.",
   "license": "Apache-2.0",

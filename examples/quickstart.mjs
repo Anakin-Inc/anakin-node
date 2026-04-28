@@ -1,5 +1,5 @@
 /**
- * @anakin/sdk — quickstart.
+ * @anakin-io/sdk — quickstart.
  *
  * Five copy-paste-able recipes:
  * 1. Scrape a single page to markdown
@@ -9,11 +9,11 @@
  * 5. Run a pre-built Wire action
  *
  * Run:
- *   npm install @anakin/sdk
+ *   npm install @anakin-io/sdk
  *   ANAKIN_API_KEY=ak-... node examples/quickstart.mjs
  */
 
-import { Anakin } from '@anakin/sdk'
+import { Anakin } from '@anakin-io/sdk'
 // If running from inside this repo before publishing, use:
 // import { Anakin } from '../dist/index.js'
 
