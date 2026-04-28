@@ -1,4 +1,4 @@
-# @anakin/sdk
+# @anakin-io/sdk
 
 [![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](https://www.typescriptlang.org)
@@ -12,17 +12,17 @@ Official Node.js / TypeScript SDK for [Anakin](https://anakin.io) — web scrapi
 ## Install
 
 ```bash
-npm install @anakin/sdk
+npm install @anakin-io/sdk
 # or
-pnpm add @anakin/sdk
+pnpm add @anakin-io/sdk
 # or
-yarn add @anakin/sdk
+yarn add @anakin-io/sdk
 ```
 
 ## Quickstart
 
 ```typescript
-import { Anakin } from '@anakin/sdk'
+import { Anakin } from '@anakin-io/sdk'
 
 const client = new Anakin({ apiKey: 'ak-...' })  // or set ANAKIN_API_KEY env var
 
@@ -70,7 +70,7 @@ import {
   ServerError,                // 5xx after retries
   NetworkError,               // DNS/connection/timeout
   WireAuthRequiredError,      // wire action needs account connection (.connectUrl)
-} from '@anakin/sdk'
+} from '@anakin-io/sdk'
 ```
 
 ## Methods

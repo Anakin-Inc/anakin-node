@@ -1,5 +1,5 @@
 /**
- * Public API for `@anakin/sdk`.
+ * Public API for `@anakin-io/sdk`.
  */
 
 export { Anakin, SessionsClient } from './client.js'

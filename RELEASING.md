@@ -1,4 +1,4 @@
-# Releasing `@anakin/sdk` to npm
+# Releasing `@anakin-io/sdk` to npm
 
 The repo ships with a GitHub Actions workflow at
 [`.github/workflows/publish.yml`](.github/workflows/publish.yml) that
@@ -32,8 +32,8 @@ manually — push a tag and the workflow does it (with provenance).
    tests + build, asserts the tag matches `package.json`, then runs
    `npm publish --access public --provenance`.
 
-4. Verify: `npm view @anakin/sdk version` should print the new number.
-   `npm install @anakin/sdk@0.1.1` should pull it.
+4. Verify: `npm view @anakin-io/sdk version` should print the new number.
+   `npm install @anakin-io/sdk@0.1.1` should pull it.
 
 ## Pre-release / dist-tag publishes
 
@@ -44,7 +44,7 @@ overwriting `latest`:
   or `beta`
 - Or: `gh workflow run publish.yml -f tag=next`
 
-Users opt in with `npm install @anakin/sdk@next`.
+Users opt in with `npm install @anakin-io/sdk@next`.
 
 ## Provenance
 

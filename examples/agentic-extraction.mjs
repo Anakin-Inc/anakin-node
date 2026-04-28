@@ -1,5 +1,5 @@
 /**
- * @anakin/sdk — agentic search with structured output.
+ * @anakin-io/sdk — agentic search with structured output.
  *
  * Demonstrates the full multi-stage AI pipeline: prompt → web search →
  * content extraction → structured JSON matching a user-supplied schema.
@@ -10,7 +10,7 @@
  *   ANAKIN_API_KEY=ak-... node examples/agentic-extraction.mjs
  */
 
-import { Anakin } from '@anakin/sdk'
+import { Anakin } from '@anakin-io/sdk'
 // If running from inside this repo before publishing, use:
 // import { Anakin } from '../dist/index.js'
 
